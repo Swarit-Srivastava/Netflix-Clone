@@ -1,0 +1,190 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Montserrat:wght@700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+
+.main{
+    background-image: url("bg.jpg");
+    background-position: centre center;
+    background-repeat: no-repeat;
+    background-size:max(1500px, 100vw);
+    height: 90vh;
+    position: relative;
+    left: -50px;
+}
+.main .box{
+    height: 90vh;
+    width: 100%;
+    opacity: 0.7;
+    position: absolute;
+    top:0;
+    background-color: black;
+    
+}
+nav{
+    display: flex;
+    max-width: 60vw;
+    margin:auto;
+    justify-content:space-between;
+    align-items: center;
+    height: 62px;
+}
+nav img{
+    color:red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    
+    font-family: "poppins", sans-serif;
+    padding: 30px;
+    line-height: 70px;
+    display: flex;
+    height:calc(100%-62px);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    color: white;
+    gap: 5px;
+}
+.hero> :first-child{
+    font-weight: bolder;
+    font-size: 56px;
+    margin: 135px 0px 0px 0px;
+}
+.hero :nth-child(2){
+    font-weight: bolder;
+    font-size: 56px;
+    margin: -3px 0px 0px 0px;
+}
+.hero :nth-child(3){
+    font-weight: 500;
+    font-size: 20px;
+    color:#FFFFFF;
+    font-weight: bolder;
+    margin: -16px 0px 0px 0px;
+}
+.hero :nth-child(4){
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.seperation{
+    height: 7px;
+    background-color: rgb(46,44,44);
+}
+.btn{
+    padding: 3px 8px;
+    font-weight: bold;
+    background-color: rgba(23,23,23,0.2);
+    color: white;
+    border: 1px solid gray;
+}
+.btn-red{
+    background-color: red;
+    padding: 16px 50px;
+    font-size: 20px;
+    border-radius: 4px;
+    color: white;
+    margin: -62px -232px 86px 161px;
+    
+}
+.main input{
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,1.5);
+    margin-right: 216px;
+    color: #FFFFFF;
+    border: 1px solid gray;
+    padding: 16px 95px 16px 16px;
+    
+}
+.btn-red-sm{
+    background-color: red;
+
+}
+.hero-button{
+    display:flex;
+    align-items: centre;
+    justify-content: centre;
+    gap:16px;
+}
+.main .hero .T{
+    margin: 137px 950px 0px 0px;
+    font-size: 24px;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+.main .hero .c{
+    margin: 0px -100px 0px 0px;
+}
+.main .hero .M{
+    margin: -25px 900px 0px 0px;
+    font-size: 24px;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+.f{
+    margin: 0px -60px 0px 0px;
+}
+.fr{
+    margin: -25px 810px 0px 0px;
+    font-size: 24px;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+.faq{
+    margin: -25px 830px 0px 0px;
+    font-size: 24px;
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+.at{
+    margin: -20px -38px 0px 0px;
+}
+.he{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.ta{
+    margin: 0px 0px 0px -10px;
+    width: 500px;
+}
+.dg{
+    
+    background-color: red;
+    padding: 16px 50px;
+    font-size: 20px;
+    border-radius: 4px;
+    color: white;
+    margin: -62px -480px 86px 161px;
+    font-weight: bolder;
+}
+a{color: rgb(209,203,203);}
+
+.mkl{
+    margin: 0px 0px 0px -900px;
+    color: rgb(209, 203, 203);
+}
